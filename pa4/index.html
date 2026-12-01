@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Café y repostería en Sabrina Café. Proyecto académico de una cafetería de barrio.">
+  <meta name="author" content="Yamil Contreras">
+  <title>Inicio | Sabrina Café</title>
+  <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="vendor/bootstrap-icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="fonts/fuentes.css">
+  <link rel="stylesheet" href="estilo.css">
+  <script src="vendor/bootstrap/bootstrap.bundle.min.js" defer></script>
+</head>
+<body>
+  <a href="#contenido" class="visually-hidden-focusable salto">Saltar al contenido</a>
+  <header class="encabezado">
+    <nav class="navbar navbar-expand-md" data-bs-theme="dark" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"><i class="bi bi-cup-hot me-2" aria-hidden="true"></i>Sabrina <span>Café</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir o cerrar menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto gap-md-4">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="contactos.html">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main id="contenido">
+    <section class="portada">
+      <div class="container">
+        <div class="row g-0 align-items-stretch">
+          <div class="col-lg-5 d-flex align-items-center">
+            <div class="texto-portada py-5 pe-lg-5">
+              <p class="text-uppercase fw-bold etiqueta">Café de barrio, hecho con cariño</p>
+              <h1>Tu pausa<br>favorita del día.</h1>
+              <p class="lead mt-4 mb-4">Un espresso recién hecho, algo dulce y tiempo para disfrutar. Así se vive Sabrina Café.</p>
+              <div class="d-flex flex-wrap gap-3">
+                <a href="#favoritos" class="btn btn-primary">Explorar la carta</a>
+                <a href="nosotros.html" class="btn btn-outline-primary">Nuestra historia</a>
+              </div>
+              <p class="ubicacion mt-5 mb-0"><i class="bi bi-geo-alt me-2" aria-hidden="true"></i>San Juan de Lurigancho · Lima</p>
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <!-- Carrusel de Bootstrap controlado por botones e indicadores. -->
+            <div id="carruselCafe" class="carousel slide h-100" aria-label="Momentos en Sabrina Café">
+              <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carruselCafe" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Ver café latte"></button>
+                <button type="button" data-bs-target="#carruselCafe" data-bs-slide-to="1" aria-label="Ver la cafetería"></button>
+                <button type="button" data-bs-target="#carruselCafe" data-bs-slide-to="2" aria-label="Ver repostería"></button>
+              </div>
+              <div class="carousel-inner h-100">
+                <div class="carousel-item active h-100">
+                  <img src="img/latte.jpg" class="d-block w-100 img-fluid foto-portada" alt="Taza de café con arte latte" width="1400" height="1000">
+                  <div class="carousel-caption"><p class="mb-0">Cada taza tiene su momento.</p></div>
+                </div>
+                <div class="carousel-item h-100">
+                  <img src="img/cafeteria.jpg" class="d-block w-100 img-fluid foto-portada" alt="Interior acogedor de una cafetería" width="1400" height="1000">
+                  <div class="carousel-caption"><p class="mb-0">Un lugar para quedarte un rato.</p></div>
+                </div>
+                <div class="carousel-item h-100">
+                  <img src="img/croissant.jpg" class="d-block w-100 img-fluid foto-portada" alt="Croissants dorados de hojaldre" width="1000" height="1000">
+                  <div class="carousel-caption"><p class="mb-0">El lado dulce de tu pausa.</p></div>
+                </div>
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#carruselCafe" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Anterior</span>
+              </button>
+              <button class="carousel-control-next" type="button" data-bs-target="#carruselCafe" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Siguiente</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="franja py-4">
+      <div class="container">
+        <div class="row text-center g-3">
+          <div class="col-md-4"><i class="bi bi-cup-hot me-2" aria-hidden="true"></i>Café preparado al momento</div>
+          <div class="col-md-4"><i class="bi bi-sun me-2" aria-hidden="true"></i>Repostería para acompañar</div>
+          <div class="col-md-4"><i class="bi bi-heart me-2" aria-hidden="true"></i>Atención cercana</div>
+        </div>
+      </div>
+    </div>
+    <section id="favoritos" class="seccion">
+      <div class="container">
+        <div class="row align-items-end mb-4 gy-3">
+          <div class="col-md-7"><p class="text-uppercase fw-bold etiqueta">Nuestra carta</p><h2 class="mb-0">Pequeños favoritos.</h2></div>
+          <div class="col-md-5"><p class="mb-0 text-md-end">Tres buenas formas de empezar tu visita.</p></div>
+        </div>
+        <div class="row g-4">
+          <article class="col-md-4">
+            <img src="img/espresso.jpg" class="img-fluid w-100 foto-producto" alt="Café espresso servido en una taza" width="1400" height="1000" loading="lazy">
+            <div class="d-flex justify-content-between align-items-baseline gap-2 mt-4"><h3 class="h4">Espresso clásico</h3><span class="fw-bold precio">S/ 8</span></div>
+            <p>Intenso, corto y aromático. Para disfrutar el carácter del café.</p>
+            <a href="contactos.html" class="btn btn-outline-primary">Consultar espresso</a>
+          </article>
+          <article class="col-md-4">
+            <img src="img/latte.jpg" class="img-fluid w-100 foto-producto" alt="Café latte con espuma decorada" width="1400" height="1000" loading="lazy">
+            <div class="d-flex justify-content-between align-items-baseline gap-2 mt-4"><h3 class="h4">Latte de la casa</h3><span class="fw-bold precio">S/ 12</span></div>
+            <p>Espresso y leche cremosa, con un sabor suave y equilibrado.</p>
+            <a href="contactos.html" class="btn btn-outline-primary">Consultar latte</a>
+          </article>
+          <article class="col-md-4">
+            <img src="img/croissant.jpg" class="img-fluid w-100 foto-producto" alt="Croissants de hojaldre recién horneados" width="1000" height="1000" loading="lazy">
+            <div class="d-flex justify-content-between align-items-baseline gap-2 mt-4"><h3 class="h4">Croissant de mantequilla</h3><span class="fw-bold precio">S/ 9</span></div>
+            <p>Capas doradas y un interior suave. El compañero de tu café.</p>
+            <a href="contactos.html" class="btn btn-outline-primary">Consultar croissant</a>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="invitacion">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-5"><img src="img/barra.jpg" class="img-fluid w-100 foto-historia" alt="Barra de una cafetería con su equipo de atención" width="1200" height="800" loading="lazy"></div>
+          <div class="col-lg-6 offset-lg-1 py-4">
+            <p class="text-uppercase fw-bold etiqueta">Detrás de la barra</p>
+            <h2>El café nos reúne.</h2>
+            <p class="lead">Creemos en las mesas compartidas y en las conversaciones que empiezan con una taza.</p>
+            <a href="nosotros.html" class="btn btn-primary mt-2">Conoce Sabrina Café</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="pie">
+    <div class="container">
+      <div class="row align-items-center gy-4">
+        <div class="col-md-5">
+          <a class="marca-pie" href="index.html">Sabrina Café</a>
+          <p class="mb-0 mt-2">Café, conversaciones y pequeñas pausas.</p>
+        </div>
+        <div class="col-md-7">
+          <nav class="d-flex flex-wrap gap-4 justify-content-md-end" aria-label="Enlaces del pie">
+            <a href="index.html">Inicio</a><a href="nosotros.html">Nosotros</a><a href="contactos.html">Contacto</a>
+          </nav>
+        </div>
+      </div>
+      <div class="creditos mt-4 pt-4">
+        <p class="mb-1">Proyecto académico · Empresa ficticia · PA4 Diseño y Desarrollo Web</p>
+        <p class="mb-0">Yamil Contreras · <a href="mailto:yamiladrielcontrerascastillo@gmail.com">yamiladrielcontrerascastillo@gmail.com</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

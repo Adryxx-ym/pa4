@@ -1,0 +1,107 @@
+/* Colores y tipografía compartidos por las tres páginas. */
+:root {
+  --vino: #571d2a;
+  --vino-oscuro: #3e1420;
+  --papel: #fffdf9;
+  --rosado: #f4e8e4;
+  --tinta: #302324;
+  --linea: #d9c8c3;
+}
+body {
+  font-family: "DM Sans", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--tinta);
+  background: var(--papel);
+}
+h1, h2, h3, .navbar-brand, .marca-pie {
+  font-family: "Baskervville", Georgia, serif;
+  font-weight: 400;
+  color: var(--vino);
+}
+h1 { font-size: clamp(2.8rem, 4.8vw, 4.6rem); line-height: 1.07; letter-spacing: -0.035em; }
+h2 { font-size: clamp(2.2rem, 3.3vw, 3.25rem); line-height: 1.15; letter-spacing: -0.025em; }
+h3 { line-height: 1.25; }
+p { color: #5d5050; }
+a { color: var(--vino); text-underline-offset: 0.2em; }
+a:hover { color: var(--vino-oscuro); }
+a:focus-visible, button:focus-visible { outline: 3px solid #a35a19; outline-offset: 4px; }
+.encabezado { background: var(--vino); }
+.navbar { padding: 1.05rem 0; }
+.navbar-brand { color: white; font-size: 2rem; line-height: 1.2; letter-spacing: -0.04em; }
+.navbar-brand span { font-size: 1.1rem; letter-spacing: 0; }
+.navbar-brand .bi { font-size: 1.65rem; }
+.nav-link { color: #f6dfdf; font-size: 1rem; }
+.navbar-nav .nav-link.active { color: white; text-decoration: underline; text-underline-offset: 0.5em; }
+.nav-link:hover { color: white; }
+.etiqueta { font-family: "DM Sans", Arial, sans-serif; font-size: 0.875rem; letter-spacing: 0.12em; color: var(--vino); }
+.portada { padding-top: 2rem; }
+.texto-portada { max-width: 33rem; }
+.texto-portada .lead { max-width: 27rem; font-size: 1.15rem; }
+.ubicacion { font-size: 0.875rem; }
+.foto-portada { height: 610px; object-fit: cover; }
+.carousel-inner { border-radius: 2px; }
+.carousel-caption { left: 0; right: 0; bottom: 0; padding: 3rem 3.5rem; background: linear-gradient(transparent, rgba(26, 12, 12, 0.8)); }
+.carousel-caption p { color: white; font-size: 1rem; }
+.carousel-control-prev, .carousel-control-next { width: 12%; }
+.carousel-control-prev-icon, .carousel-control-next-icon { background-color: rgba(40, 17, 20, 0.65); border-radius: 50%; background-size: 55%; width: 2.5rem; height: 2.5rem; }
+.btn { border-radius: 3px; padding: 0.75rem 1.2rem; font-size: 0.95rem; font-weight: 600; }
+.btn-primary {
+  --bs-btn-bg: var(--vino);
+  --bs-btn-border-color: var(--vino);
+  --bs-btn-hover-bg: var(--vino-oscuro);
+  --bs-btn-hover-border-color: var(--vino-oscuro);
+  --bs-btn-active-bg: var(--vino-oscuro);
+  --bs-btn-active-border-color: var(--vino-oscuro);
+  --bs-btn-focus-shadow-rgb: 87, 29, 42;
+}
+.btn-outline-primary {
+  --bs-btn-color: var(--vino);
+  --bs-btn-border-color: var(--vino);
+  --bs-btn-hover-bg: var(--vino);
+  --bs-btn-hover-border-color: var(--vino);
+  --bs-btn-active-bg: var(--vino);
+  --bs-btn-active-border-color: var(--vino);
+  --bs-btn-focus-shadow-rgb: 87, 29, 42;
+}
+.franja { background: var(--rosado); color: var(--vino); margin-top: 2rem; font-size: 0.95rem; }
+.seccion { padding: 5rem 0; }
+.foto-producto { height: 280px; object-fit: cover; }
+.precio { white-space: nowrap; color: var(--vino); }
+.invitacion { padding: 0 0 5rem; }
+.foto-historia { height: 350px; object-fit: cover; }
+.titulo-pagina { padding: 4.5rem 0 4rem; }
+.titulo-pagina .lead { max-width: 42rem; font-size: 1.15rem; }
+.foto-nosotros { height: 440px; object-fit: cover; }
+.pilares { background: var(--rosado); }
+.icono-pilar { font-size: 2rem; color: var(--vino); }
+.foto-equipo { height: 260px; object-fit: cover; }
+.rol { border-bottom: 1px solid var(--linea); }
+.form-control, .form-select { padding: 0.8rem; border-color: #bba6a0; border-radius: 3px; background-color: white; }
+.form-control:focus, .form-select:focus { border-color: var(--vino); box-shadow: 0 0 0 0.2rem #571d2a25; }
+.form-check-input:checked { background-color: var(--vino); border-color: var(--vino); }
+.form-label, .form-check-label { font-size: 1rem; }
+.datos-contacto { background: var(--rosado); }
+.correo, .creditos { overflow-wrap: anywhere; }
+.foto-contacto { height: 210px; object-fit: cover; }
+.resultado:empty { display: none; }
+.resultado { border-left: 3px solid var(--vino); padding: 0.75rem 1rem; background: var(--rosado); color: var(--vino); }
+.pie { background: var(--vino-oscuro); padding: 3rem 0 2rem; }
+.pie p, .pie a { color: #f5e7e4; }
+.marca-pie { font-size: 2rem; text-decoration: none; }
+.creditos { border-top: 1px solid #764550; font-size: 0.875rem; }
+.salto:focus { display: block; padding: 1rem; background: white; color: var(--vino); }
+@media (max-width: 991.98px) {
+  .texto-portada { max-width: none; }
+  .foto-portada { height: 470px; }
+  .foto-nosotros { height: 360px; }
+}
+@media (max-width: 575.98px) {
+  .navbar-brand { font-size: 1.8rem; }
+  .portada { padding-top: 0; }
+  .foto-portada { height: 350px; }
+  .foto-producto { height: 300px; }
+  .titulo-pagina { padding: 3rem 0; }
+  .seccion { padding: 3.5rem 0; }
+  .invitacion { padding-bottom: 3.5rem; }
+}

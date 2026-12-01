@@ -1,0 +1,10 @@
+img/espresso.jpg
+https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?auto=format&fit=crop&w=1400&q=85
+img/latte.jpg
+https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=1400&q=85
+img/croissant.jpg
+https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1000&q=85
+img/cafeteria.jpg
+https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1400&q=85
+img/barra.jpg
+https://images.unsplash.com/photo-1525648199074-cee30ba79a4a?auto=format&fit=crop&w=1200&q=85
